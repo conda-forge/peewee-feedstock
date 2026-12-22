@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/aarch64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -7,11 +9,11 @@ c_stdlib:
 c_stdlib_version:
 - '2.17'
 channel_sources:
-- conda-forge,conda-forge/label/python_rc
+- conda-forge
 channel_targets:
 - conda-forge main
 docker_image:
-- quay.io/condaforge/linux-anvil-x86_64:alma10
+- quay.io/condaforge/linux-anvil-aarch64:alma10
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -21,7 +23,4 @@ python:
 sqlite:
 - '3'
 target_platform:
-- linux-64
-zip_keys:
-- - python
-  - channel_sources
+- linux-aarch64
